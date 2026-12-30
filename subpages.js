@@ -23,7 +23,7 @@
     if (links && joinLink && contactLink) {
       contactLink.href = '/contact';
       links.insertBefore(contactLink, joinLink);
-      joinLink.innerHTML = 'Join Us <span aria-hidden="true">↗</span>';
+      joinLink.innerHTML = 'Join Us';
     }
   }
 
