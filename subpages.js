@@ -1,16 +1,6 @@
 (() => {
     const navigation = document.querySelector('.nav');
-    if (navigation && !document.querySelector('.metadata-bar')) {
-    const metadata = document.createElement('div');
-    metadata.className = 'metadata-bar';
-    metadata.innerHTML = `
-      <div class="container metadata-bar__inner">
-        <span><b>Founded</b> · Silicon Valley · 2025</span>
-        <span class="metadata-bar__middle">Filed under <b>Legal AI Community</b></span>
-        <span class="metadata-bar__status"><i></i> 1,000+ professionals · US / Asia</span>
-      </div>`;
-    navigation.insertAdjacentElement('beforebegin', metadata);
-
+    if (navigation) {
     const links = navigation.querySelector('.nav-links');
     const cleanRoutes = new Set(['about', 'events', 'partners', 'join']);
     links?.querySelectorAll('a[href]').forEach((link) => {
